@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.card-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+}
+.yt-card{
+    width: calc(33.33% - 32px);
+    margin: 16px;
+
+}
+.yt-card-img img{
+    width: 100%;
+}
+.yt-card-detail{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+}
+
+.avatar img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+
+
+.checkbox-wrapper{
+    display: flex;
+}
+
+.main-navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.main-navbar ul{
+    list-style-type: none;
+    display: flex;
+}
+.main-navbar ul li{
+    margin: 12px;
+}
+.search-box{
+    width: 600px;
+    height: 40px;
+    border:1px solid #cccbcb;
+    border-bottom-left-radius: 24px;
+    border-top-left-radius: 24px;
+}
+.search-btn{
+    height: 40px;
+    padding: 4px 16px;
+    border-bottom-right-radius: 24px;
+    border-top-right-radius: 24px;
+    border: 1px solid #cccbcb;
+}
+
+.logo img{
+    width: 150px;
+}
+.create-btn{
+    display: flex;
+    align-items: center;
+    background-color: lightgray;
+    padding: 6px 12px;
+    border-radius: 24px;
+}
+.user-avatar img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+.right-ctrl-btns{
+    display: flex;
+    align-items: center;
+}
+
+.search-wrapper{
+    display: flex;
+    align-items: center;
+}
+.logo-container{
+    align-items: center;
+}
+
+
+
+/* utility classes */
+.d-flex{
+    display: flex;
+}
+.alig-items-center{
+    align-items: center;
+}
